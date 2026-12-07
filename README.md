@@ -1,4 +1,4 @@
-#LumiMind: Sentiment Analysis & Conversational AI Chatbot
+LumiMind: Sentiment Analysis & Conversational AI Chatbot
 
 A real-time AI-powered chatbot built with Java Spring Boot. It integrates with the Ollama AI server, provides a web-based UI, and stores chat data in MySQL.
 
